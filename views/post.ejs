@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title><%= post.title %> | InkSpace</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>InkSpace.</h1>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/create">Create Post</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <a href="/">← Back to Home</a>
+
+        <article class="full-post">
+
+            <h1><%= post.title %></h1>
+
+            <small>Published on <%= post.date %></small>
+
+            <hr>
+
+            <p><%= post.content %></p>
+
+        </article>
+
+    </main>
+
+</body>
+
+</html>
