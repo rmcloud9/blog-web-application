@@ -2,7 +2,7 @@ import express from "express";
 import bodyParser from "body-parser";
 
 const app = express();
-const port = 3000;
+const port = process.env.PORT || 3000;
 
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static("public"));
@@ -92,11 +92,6 @@ app.post("/delete/:id", (req, res) => {
     res.redirect("/");
 });
 
-
-/*app.listen(port, () => {
+app.listen(port, () => {
     console.log(`Server is running on port ${port}`);
-});*/
-
-app.listen(process.env.PORT || port, "0.0.0.0", () => {
-    console.log(`Server running on port ${process.env.PORT || port}`);
-});
+})
